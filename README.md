@@ -22,7 +22,7 @@ Pipeline de données en temps réel pour une plateforme fictive de livraison de 
 Les commandes arrivent dans Kafka, Spark Structured Streaming les traite et les range dans un lac MinIO en trois couches (Bronze, Silver, Gold) avec Delta Lake. Analyse de graphes avec GraphFrames et GraphX (Scala). En binôme avec [Mohamed Lemine](https://github.com/MohamedLemine1x).
 
 ### [hydroinsight](https://github.com/aymennadir/hydroinsight)
-Pipeline Big Data sur 25 ans de pluie journalière et les barrages du bassin du Tensift (données ouvertes data.gov.ma) : Spark SQL, MLlib (régression, Random Forest, K-Means), Structured Streaming, version Databricks et application Streamlit d'aide à la décision. En binôme avec [Mohamed Lemine](https://github.com/MohamedLemine1x).
+Pipeline Big Data et **machine learning** sur 25 ans de pluie journalière et les barrages du bassin du Tensift (données ouvertes data.gov.ma) : Spark SQL, modèles Spark MLlib (régression de la pluie, classification des jours pluvieux par Random Forest, clustering K-Means), Structured Streaming, version Databricks et application Streamlit d'aide à la décision. En binôme avec [Mohamed Lemine](https://github.com/MohamedLemine1x).
 
 ### [FraudScore : détection de fraudes bancaires](https://github.com/MohamedLemine1x/Pfa-Fraude-bancaire-.) *(PFA)*
 Plateforme de scoring des transactions sur PaySim, en binôme avec [Mohamed Lemine](https://github.com/MohamedLemine1x).
