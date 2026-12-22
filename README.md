@@ -13,6 +13,10 @@ Pipeline DVC, suivi et registre MLflow, recherche d'hyperparamètres avec Optuna
 Projet de stage : chatbot d'assistance client pour un opérateur régional d'eau et d'électricité, fondé sur une architecture RAG.
 Recherche hybride (dense + BM25, fusion RRF), reranking par cross-encoder, HyDE, mémoire conversationnelle, français et arabe. Interface Chainlit, dashboard d'administration Streamlit et évaluation RAGAS : Recall@6 de 0,95 et faithfulness de 0,96.
 
+### [rag-assistant-scolarite](https://github.com/aymennadir/rag-assistant-scolarite)
+Assistant qui répond aux questions récurrentes des étudiants à partir des documents officiels de scolarité, en citant ses sources, et transmet les cas incertains au secrétariat (numéro de demande, réponse par e-mail).
+Recherche hybride (E5 + BM25) sur ChromaDB, LLM via Groq ou Claude, deux applications Streamlit (étudiants et secrétariat), 26/26 questions test réussies et fidélité aux sources de 0,96 (RAGAS).
+
 ### [fastfood-pipeline-spark](https://github.com/aymennadir/fastfood-pipeline-spark)
 Pipeline de données en temps réel pour une plateforme fictive de livraison de repas.
 Les commandes arrivent dans Kafka, Spark Structured Streaming les traite et les range dans un lac MinIO en trois couches (Bronze, Silver, Gold) avec Delta Lake. Analyse de graphes avec GraphFrames et GraphX (Scala). En binôme avec [Mohamed Lemine](https://github.com/MohamedLemine1x).
@@ -35,5 +39,5 @@ Plateforme Django de gestion scolaire : étudiants, enseignants, classes, absenc
 
 **Langages** : Python, Scala, TypeScript, SQL
 **ML et MLOps** : scikit-learn, XGBoost, LightGBM, SHAP, Hugging Face Transformers, Diffusers, PEFT, Optuna, LangChain, RAGAS, MLflow, DVC, Prefect, Evidently
-**Données** : Apache Spark, Kafka, MinIO, Delta Lake, Qdrant, pandas, SQLite
+**Données** : Apache Spark, Kafka, MinIO, Delta Lake, Qdrant, ChromaDB, pandas, SQLite
 **Web et déploiement** : FastAPI, Django, Streamlit, Chainlit, Gradio, Docker, Docker Compose, GitHub Actions, Prometheus, Grafana
