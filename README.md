@@ -21,6 +21,9 @@ Recherche hybride (E5 + BM25) sur ChromaDB, LLM via Groq ou Claude, deux applica
 Pipeline de données en temps réel pour une plateforme fictive de livraison de repas.
 Les commandes arrivent dans Kafka, Spark Structured Streaming les traite et les range dans un lac MinIO en trois couches (Bronze, Silver, Gold) avec Delta Lake. Analyse de graphes avec GraphFrames et GraphX (Scala). En binôme avec [Mohamed Lemine](https://github.com/MohamedLemine1x).
 
+### [hydroinsight](https://github.com/aymennadir/hydroinsight)
+Pipeline Big Data sur 25 ans de pluie journalière et les barrages du bassin du Tensift (données ouvertes data.gov.ma) : Spark SQL, MLlib (régression, Random Forest, K-Means), Structured Streaming, version Databricks et application Streamlit d'aide à la décision. En binôme avec [Mohamed Lemine](https://github.com/MohamedLemine1x).
+
 ### [FraudScore : détection de fraudes bancaires](https://github.com/MohamedLemine1x/Pfa-Fraude-bancaire-.) *(PFA)*
 Plateforme de scoring des transactions sur PaySim, en binôme avec [Mohamed Lemine](https://github.com/MohamedLemine1x).
 XGBoost, LightGBM, stacking et features de graphe (node2vec), explicabilité SHAP, API FastAPI sécurisée (JWT, CSRF, audit), dashboard Streamlit à quatre rôles et parcours de contestation client. Mise en évidence d'une fuite de données dans PaySim : les scores parfaits retombent à une AUC-PR réaliste de 0,77.
@@ -39,5 +42,5 @@ Plateforme Django de gestion scolaire : étudiants, enseignants, classes, absenc
 
 **Langages** : Python, Scala, TypeScript, SQL
 **ML et MLOps** : scikit-learn, XGBoost, LightGBM, SHAP, Hugging Face Transformers, Diffusers, PEFT, Optuna, LangChain, RAGAS, MLflow, DVC, Prefect, Evidently
-**Données** : Apache Spark, Kafka, MinIO, Delta Lake, Qdrant, ChromaDB, pandas, SQLite
+**Données** : Apache Spark, Databricks, Kafka, MinIO, Delta Lake, Qdrant, ChromaDB, pandas, SQLite
 **Web et déploiement** : FastAPI, Django, Streamlit, Chainlit, Gradio, Docker, Docker Compose, GitHub Actions, Prometheus, Grafana
