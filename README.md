@@ -9,6 +9,10 @@ Je m'intéresse surtout à ce qui se passe **après** l'entraînement d'un modè
 Plateforme MLOps complète pour classer des avis de films français (CamemBERT).
 Pipeline DVC, suivi et registre MLflow, recherche d'hyperparamètres avec Optuna, API FastAPI, Docker Compose, monitoring Prometheus et Grafana, détection de drift avec Evidently et **réentraînement automatique**. CI GitHub Actions et application mobile React Native.
 
+### [srm-rsk-chatbot](https://github.com/aymennadir/srm-rsk-chatbot)
+Projet de stage : chatbot d'assistance client pour un opérateur régional d'eau et d'électricité, fondé sur une architecture RAG.
+Recherche hybride (dense + BM25, fusion RRF), reranking par cross-encoder, HyDE, mémoire conversationnelle, français et arabe. Interface Chainlit, dashboard d'administration Streamlit et évaluation RAGAS : Recall@6 de 0,95 et faithfulness de 0,96.
+
 ### [fastfood-pipeline-spark](https://github.com/aymennadir/fastfood-pipeline-spark)
 Pipeline de données en temps réel pour une plateforme fictive de livraison de repas.
 Les commandes arrivent dans Kafka, Spark Structured Streaming les traite et les range dans un lac MinIO en trois couches (Bronze, Silver, Gold) avec Delta Lake. Analyse de graphes avec GraphFrames et GraphX (Scala). En binôme avec [Mohamed Lemine](https://github.com/MohamedLemine1x).
@@ -21,9 +25,12 @@ XGBoost, LightGBM, stacking et features de graphe (node2vec), explicabilité SHA
 Du référentiel public des médicaments CNOPS (data.gov.ma) à un modèle servi en HTTP : prédire si un médicament est un générique ou un princeps.
 Pipeline reproductible DVC, MLflow (suivi, registre, alias de production), orchestration Prefect, carte de modèle et garde-fou d'explicabilité.
 
+### [SchoolSystem](https://github.com/aymennadir/SchoolSystem)
+Plateforme Django de gestion scolaire : étudiants, enseignants, classes, absences, emplois du temps et notes, avec un espace par profil.
+
 ## Outils
 
 **Langages** : Python, Scala, TypeScript, SQL
-**ML et MLOps** : scikit-learn, XGBoost, LightGBM, SHAP, Hugging Face Transformers, Optuna, MLflow, DVC, Prefect, Evidently
-**Données** : Apache Spark, Kafka, MinIO, Delta Lake, pandas
-**Déploiement** : FastAPI, Streamlit, Docker, Docker Compose, GitHub Actions, Prometheus, Grafana
+**ML et MLOps** : scikit-learn, XGBoost, LightGBM, SHAP, Hugging Face Transformers, Optuna, LangChain, RAGAS, MLflow, DVC, Prefect, Evidently
+**Données** : Apache Spark, Kafka, MinIO, Delta Lake, Qdrant, pandas, SQLite
+**Web et déploiement** : FastAPI, Django, Streamlit, Chainlit, Docker, Docker Compose, GitHub Actions, Prometheus, Grafana
