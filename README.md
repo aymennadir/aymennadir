@@ -22,7 +22,7 @@ Plateforme de scoring des transactions sur PaySim, en binôme avec [Mohamed Lemi
 XGBoost, LightGBM, stacking et features de graphe (node2vec), explicabilité SHAP, API FastAPI sécurisée (JWT, CSRF, audit), dashboard Streamlit à quatre rôles et parcours de contestation client. Mise en évidence d'une fuite de données dans PaySim : les scores parfaits retombent à une AUC-PR réaliste de 0,77.
 
 ### [zellige-lora](https://github.com/aymennadir/zellige-lora)
-Adapter Stable Diffusion 1.5 au zellige marocain avec LoRA (Diffusers, PEFT), à partir de 39 images sous licence libre et sur un seul GPU T4. Évaluation par score CLIP, étude du rang et du nombre de pas, démo Gradio. Projet de groupe avec [Mohamed Lemine](https://github.com/MohamedLemine1x) et Sami Zriba.
+Adapter Stable Diffusion 1.5 au zellige marocain avec LoRA (Diffusers, PEFT), à partir de 39 images sous licence libre et sur un seul GPU T4. Évaluation par score CLIP, étude du rang et du nombre de pas, démo Gradio. Projet de groupe avec [Mohamed Lemine](https://github.com/MohamedLemine1x).
 
 ### [TP-Mlops](https://github.com/aymennadir/TP-Mlops)
 Du référentiel public des médicaments CNOPS (data.gov.ma) à un modèle servi en HTTP : prédire si un médicament est un générique ou un princeps.
