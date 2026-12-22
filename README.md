@@ -1,7 +1,7 @@
 # Aymen Nadir
 
 Étudiant en 5e année **Intelligence Artificielle et Science des Données** à l'EMSI (Maroc).
-Je m'intéresse surtout à ce qui se passe **après** l'entraînement d'un modèle : le rendre reproductible, le déployer, le surveiller et le réentraîner quand les données changent.
+Je conçois des applications d'IA utilisables de bout en bout : assistants **RAG** qui répondent à partir de documents en citant leurs sources, modèles génératifs adaptés à un domaine, pipelines de données en temps réel et chaînes **MLOps** pour déployer et surveiller les modèles.
 
 ## Projets
 
