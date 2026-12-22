@@ -21,6 +21,9 @@ Les commandes arrivent dans Kafka, Spark Structured Streaming les traite et les 
 Plateforme de scoring des transactions sur PaySim, en binôme avec [Mohamed Lemine](https://github.com/MohamedLemine1x).
 XGBoost, LightGBM, stacking et features de graphe (node2vec), explicabilité SHAP, API FastAPI sécurisée (JWT, CSRF, audit), dashboard Streamlit à quatre rôles et parcours de contestation client. Mise en évidence d'une fuite de données dans PaySim : les scores parfaits retombent à une AUC-PR réaliste de 0,77.
 
+### [zellige-lora](https://github.com/aymennadir/zellige-lora)
+Adapter Stable Diffusion 1.5 au zellige marocain avec LoRA (Diffusers, PEFT), à partir de 39 images sous licence libre et sur un seul GPU T4. Évaluation par score CLIP, étude du rang et du nombre de pas, démo Gradio. Projet de groupe avec [Mohamed Lemine](https://github.com/MohamedLemine1x) et Sami Zriba.
+
 ### [TP-Mlops](https://github.com/aymennadir/TP-Mlops)
 Du référentiel public des médicaments CNOPS (data.gov.ma) à un modèle servi en HTTP : prédire si un médicament est un générique ou un princeps.
 Pipeline reproductible DVC, MLflow (suivi, registre, alias de production), orchestration Prefect, carte de modèle et garde-fou d'explicabilité.
@@ -31,6 +34,6 @@ Plateforme Django de gestion scolaire : étudiants, enseignants, classes, absenc
 ## Outils
 
 **Langages** : Python, Scala, TypeScript, SQL
-**ML et MLOps** : scikit-learn, XGBoost, LightGBM, SHAP, Hugging Face Transformers, Optuna, LangChain, RAGAS, MLflow, DVC, Prefect, Evidently
+**ML et MLOps** : scikit-learn, XGBoost, LightGBM, SHAP, Hugging Face Transformers, Diffusers, PEFT, Optuna, LangChain, RAGAS, MLflow, DVC, Prefect, Evidently
 **Données** : Apache Spark, Kafka, MinIO, Delta Lake, Qdrant, pandas, SQLite
-**Web et déploiement** : FastAPI, Django, Streamlit, Chainlit, Docker, Docker Compose, GitHub Actions, Prometheus, Grafana
+**Web et déploiement** : FastAPI, Django, Streamlit, Chainlit, Gradio, Docker, Docker Compose, GitHub Actions, Prometheus, Grafana
