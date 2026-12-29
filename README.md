@@ -28,6 +28,10 @@ A Big Data and **machine learning** pipeline covering 25 years of daily rainfall
 A transaction scoring platform based on PaySim, built with [Mohamed Lemine](https://github.com/MohamedLemine1x).
 XGBoost, LightGBM, stacking and graph features (node2vec), SHAP explainability, a secured FastAPI API (JWT, CSRF, audit), a Streamlit dashboard with four roles and a customer dispute workflow. The project exposed a data leak in PaySim: the perfect scores drop to a realistic AUC-PR of 0.77.
 
+### [traffic-sign-recognition-hog-svm-yolov8](https://github.com/aymennadir/traffic-sign-recognition-hog-svm-yolov8)
+Traffic sign recognition and detection, combining classical computer vision and deep learning.
+HOG + linear SVM classification into the 43 GTSRB classes (90.25% accuracy on the official test set), YOLOv8s detection fine-tuned on four sign categories (mAP@50 of 96.4%), and a hybrid video pipeline that chains the two. FastAPI API and Streamlit interface. Built with [Mohamed Lemine](https://github.com/MohamedLemine1x).
+
 ### [zellige-lora](https://github.com/aymennadir/zellige-lora)
 Adapting Stable Diffusion 1.5 to Moroccan zellige with LoRA (Diffusers, PEFT), using 39 freely licensed images and a single T4 GPU. CLIP score evaluation, study of the rank and number of steps, Gradio demo. Group project with [Mohamed Lemine](https://github.com/MohamedLemine1x).
 
